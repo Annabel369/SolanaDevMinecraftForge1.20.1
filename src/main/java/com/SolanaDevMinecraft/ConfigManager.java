@@ -32,14 +32,14 @@ public class ConfigManager {
         BUILDER.push("Database");
         DB_URL = BUILDER.define("url", "jdbc:mysql://localhost:3306/banco");
         DB_USER = BUILDER.define("user", "root");
-        DB_PASSWORD = BUILDER.define("password", "0073007");
+        DB_PASSWORD = BUILDER.define("password", "SUA_SENHA_AQUI");
         DB_USE_SSL = BUILDER.define("use_ssl", false);
         DB_VERIFY_CERT = BUILDER.define("verify_server_certificate", true);
         BUILDER.pop();
 
         BUILDER.push("Docker");
         DOCKER_HOST = BUILDER.define("host", "localhost/web_sol/panda_full");
-        API_WEB_KEY = BUILDER.define("api_web_key", "b493d48364afe44d");
+        API_WEB_KEY = BUILDER.define("api_web_key", "SUA_CHAVE_AQUI");
         SOLANA_COMMAND = BUILDER.define("solana_command", "solana");
         BASE_PATH = BUILDER.define("base_path", "/home/astral/astralcoin");
         WALLET_BANK = BUILDER.define("wallet_bank_store_admin", "3uiJx2GHu5qV43BEJ8hHMiGYYHQG7ZTzTzMyhiNQ1Fp4");
